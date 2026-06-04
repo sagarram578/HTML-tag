@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Complete HTML Form</title>
+</head>
+<body bgcolor="#eef6ff" text="#1a1a1a" link="#1a73e8" vlink="#5f6b91" alink="#2a4d9f">
+
+    <center>
+        <table width="90%" border="0" cellpadding="18" cellspacing="0" bgcolor="#ffffff">
+            <tr>
+                <td>
+                    <h1><font color="#064273">HTML Form with All Form Tags & Input Types</font></h1>
+
+    <form action="#" method="post">
+
+        <!-- Text Inputs -->
+        <fieldset>
+            <legend><font color="#064273">Basic Inputs</font></legend>
+
+            <label>Text:</label>
+            <input type="text" name="fullname"><br><br>
+
+            <label>Password:</label>
+            <input type="password" name="password"><br><br>
+
+            <label>Email:</label>
+            <input type="email" name="email"><br><br>
+
+            <label>Number:</label>
+            <input type="number" name="age"><br><br>
+
+            <label>Telephone:</label>
+            <input type="tel" name="phone"><br><br>
+
+            <label>URL:</label>
+            <input type="url" name="website"><br><br>
+
+            <label>Search:</label>
+            <input type="search" name="search"><br><br>
+        </fieldset>
+
+        <br>
+
+        <!-- Date & Time Inputs -->
+        <fieldset>
+            <legend><font color="#064273">Date and Time</font></legend>
+
+            <label>Date:</label>
+            <input type="date" name="date"><br><br>
+
+            <label>Time:</label>
+            <input type="time" name="time"><br><br>
+
+            <label>DateTime Local:</label>
+            <input type="datetime-local" name="datetime"><br><br>
+
+            <label>Month:</label>
+            <input type="month" name="month"><br><br>
+
+            <label>Week:</label>
+            <input type="week" name="week"><br><br>
+        </fieldset>
+
+        <br>
+
+        <!-- Selection Inputs -->
+        <fieldset>
+            <legend><font color="#064273">Selection Controls</font></legend>
+
+            <label>Gender:</label>
+            <input type="radio" name="gender" value="Male"> Male
+            <input type="radio" name="gender" value="Female"> Female
+            <input type="radio" name="gender" value="Other"> Other
+            <br><br>
+
+            <label>Skills:</label>
+            <input type="checkbox" name="skills" value="HTML"> HTML
+            <input type="checkbox" name="skills" value="CSS"> CSS
+            <input type="checkbox" name="skills" value="JS"> JavaScript
+            <br><br>
+
+            <label>Range:</label>
+            <input type="range" min="0" max="100">
+            <br><br>
+
+            <label>Color:</label>
+            <input type="color">
+            <br><br>
+        </fieldset>
+
+        <br>
+
+        <!-- File Upload -->
+        <fieldset>
+            <legend><font color="#064273">File Upload</font></legend>
+
+            <label>Upload File:</label>
+            <input type="file">
+            <br><br>
+        </fieldset>
+
+        <br>
+
+        <!-- Hidden Input -->
+        <input type="hidden" name="userid" value="101">
+
+        <!-- Textarea -->
+        <fieldset>
+            <legend><font color="#064273">Comments</font></legend>
+
+            <label>Address:</label><br>
+            <textarea rows="5" cols="40"></textarea>
+        </fieldset>
+
+        <br>
+
+        <!-- Select Dropdown -->
+        <fieldset>
+            <legend><font color="#064273">Select Options</font></legend>
+
+            <label>Country:</label>
+            <select>
+                <option>India</option>
+                <option>USA</option>
+                <option>UK</option>
+                <option>Canada</option>
+            </select>
+            <br><br>
+
+            <label>Multiple Select:</label>
+            <select multiple>
+                <option>Python</option>
+                <option>Java</option>
+                <option>C++</option>
+                <option>JavaScript</option>
+            </select>
+        </fieldset>
+
+        <br>
+
+        <!-- Datalist -->
+        <fieldset>
+            <legend><font color="#064273">Datalist Example</font></legend>
+
+            <label>Choose Browser:</label>
+            <input list="browsers">
+
+            <datalist id="browsers">
+                <option value="Chrome">
+                <option value="Firefox">
+                <option value="Edge">
+                <option value="Safari">
+            </datalist>
+        </fieldset>
+
+        <br>
+
+        <!-- Progress and Meter -->
+        <fieldset>
+            <legend><font color="#064273">Progress & Meter</font></legend>
+
+            <label>Progress:</label>
+            <progress value="70" max="100"></progress>
+            <br><br>
+
+            <label>Meter:</label>
+            <meter value="8" min="0" max="10"></meter>
+        </fieldset>
+
+        <br>
+
+        <!-- Output -->
+        <fieldset>
+            <legend><font color="#064273">Output Example</font></legend>
+
+            <input type="number" id="num1" value="10">
+            +
+            <input type="number" id="num2" value="20">
+            =
+            <output id="result">30</output>
+        </fieldset>
+
+        <br>
+
+        <!-- Buttons -->
+        <fieldset>
+            <legend><font color="#064273">Buttons</font></legend>
+
+            <input type="submit" value="Submit">
+            <input type="reset" value="Reset">
+            <input type="button" value="Click Me">
+
+            <button type="button">Normal Button</button>
+            <button type="submit">Submit Button</button>
+        </fieldset>
+
+    </form>
+                </td>
+            </tr>
+        </table>
+    </center>
+
+</body>
+</html>
